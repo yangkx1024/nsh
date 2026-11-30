@@ -8406,6 +8406,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "web-scheme-demo"
+version = "0.7.2"
+dependencies = [
+ "env_logger",
+ "log",
+ "nsh-base",
+ "nsh-core",
+ "nsh-platform-linux",
+ "nsh-platform-macos",
+ "nsh-platform-windows",
+]
+
+[[package]]
 name = "web-sys"
 version = "0.3.106"
 source = "registry+https://github.com/rust-lang/crates.io-index"
